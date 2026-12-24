@@ -1,5 +1,11 @@
 streamlit
 pandas
-openpyxl
-plotly
 numpy
+openpyxl
+scikit-learn
+plotly
+matplotlib
+seaborn
+xgboost
+scipy
+joblib
