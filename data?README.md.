@@ -1,0 +1,45 @@
+Supply Chain Intelligence
+
+An AI-powered Supply Chain Intelligence platform developed for the Supply Chain Hackathon.
+
+Project Overview
+
+This project analyzes supply chain data to generate actionable insights and support better business decisions.
+
+Key Features
+
+Supply chain data analysis
+
+Inventory monitoring
+
+Demand forecasting
+
+AI-driven insights
+
+Supply chain performance tracking
+
+Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+Machine Learning
+
+Google Colab
+
+Project Files
+
+supply_chain_agent.ipynb – Main project notebook
+
+results.xlsx – Generated analysis results
+
+Developed For
+
+Supply Chain Hackathon
+
+Author
+
+K. Sai Praneeth
